@@ -2,11 +2,12 @@
 <html lang="vi"><head><meta charset="utf-8"><title>Bida 3D</title>
 <meta name="claude:search" content="Game bida lỗ 3D chơi trên trình duyệt điện thoại và máy tính. Chơi Đền 3-6-9 từ 2 đến 6 người chuyền tay trên một máy: ngắm, kéo lực, chọn xoáy, đổi 5 góc nhìn, bật tắt đường bắn. Bàn 9 feet nỉ xanh trong phòng bida ốp gỗ có quầy bar. Pool game, nine-ball, billiards.">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
-<link rel="stylesheet" href="style.css?v=0.5.1"></head><body>
+<link rel="stylesheet" href="style.css?v=0.6.0"></head><body>
 <canvas id="cv" aria-label="Bàn bida 3D"></canvas><div id="vg"></div><canvas id="fx" hidden aria-hidden="true"></canvas>
 <div id="hud" hidden>
   <div id="ps"></div><div id="msg" class="g"></div>
   <div id="tl"><button id="bView" class="g b" aria-label="Đổi góc nhìn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.5h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg></button><div id="bd" class="g" role="img" hidden></div></div>
+  <button id="bSay" class="g b" aria-label="Nói" aria-expanded="false" hidden><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v11h-8l-4.5 4v-4H4z"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01" stroke-width="2.6" stroke-linecap="round"/></svg></button>
   <button id="bMenu" class="g b" aria-label="Cài đặt"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="8.6" stroke-width="3" stroke-dasharray="3.4 3.354" stroke-dashoffset="1.7"/><circle cx="12" cy="12" r="5.6" stroke-width="3.4"/></svg></button>
   <button id="spin" aria-label="Chọn điểm chạm trên bi cái"><i></i></button><div id="spinL" class="lab">Điểm chạm</div>
   <div id="up" class="g" role="slider" aria-orientation="vertical" aria-label="Góc dựng cơ" aria-valuemin="0" aria-valuemax="80" aria-valuenow="0" tabindex="0"><svg viewBox="0 0 90 64" width="100%" height="100%" aria-hidden="true"><path d="M4 55h82" stroke="#3f9bd8" stroke-width="3" stroke-linecap="round"/><path class="arc" d="M30 45A44 44 0 0 1 66.4 1.7" fill="none" stroke="#fff5" stroke-width="1.5" stroke-dasharray="2 4"/><g id="upC"><path d="M63 45 4 42.6v4.8z" fill="#f3cf94"/><path d="M30 43.7 4 42.4v5.2l26-1.3z" fill="#b5622f"/><path d="M63 44.2h-4v1.6h4z" fill="#3f8fd0"/></g><circle cx="74" cy="45" r="9" fill="#f4efe2"/></svg></div><div id="upL" class="lab">Góc cơ</div>
@@ -14,10 +15,11 @@
   <div id="pow" class="g" role="slider" aria-orientation="vertical" aria-label="Thanh lực, kéo xuống rồi thả để đánh" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><i></i><b></b></div><div id="powL" class="lab">Kéo xuống</div>
   <div id="tip" class="g" hidden><b>Chơi bằng chuột</b><p><u>Ngắm</u> giữ chuột trái rê trên bàn</p><p><u>Đánh</u> kéo thanh lực xuống, thả ra</p><p><u>Hủy</u> đẩy lên lại rồi thả</p><p><u>Ngắm kỹ</u> phím ← → hoặc giữ Shift</p><p><u>Góc nhìn</u> giữ chuột phải</p></div>
   <div id="pop" aria-hidden="true"></div>
+  <div id="bubs" aria-live="polite"></div><div id="tray" class="g" hidden></div>
   <div id="toast" role="status"></div><div id="obar" class="g" hidden></div>
 </div>
 <div id="pad" class="ov" hidden><div class="padc"><div id="ball"><i></i></div><div class="row"><button id="padC" class="s">Về giữa</button><button id="padOk" class="go">Xong</button></div></div></div>
 <div id="dlg" class="ov" hidden><div class="card" id="dc"></div></div>
 <div id="start" class="ov st"><div class="card"><h1>Bida 3D</h1><p id="ld">Đang chuẩn bị phòng bida…</p><div id="bar"><i></i></div><form id="set" hidden></form><div id="on" hidden></div></div></div>
-<script type="module" src="js/game.js?v=0.5.1"></script>
+<script type="module" src="js/game.js?v=0.6.0"></script>
 </body></html>
